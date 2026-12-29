@@ -23,7 +23,6 @@ from joesandboxv2_consts import (
     JOE_JSON_SIGNATURED_DETECTIONS,
 )
 
-
 USABLE_ANALYSIS_SECTIONS = (
     JOE_JSON_GENERAL_INFO,
     JOE_JSON_FILE_INFO,

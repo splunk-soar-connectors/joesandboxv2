@@ -28,7 +28,6 @@ from phantom.action_result import ActionResult
 from phantom.base_connector import BaseConnector
 from phantom.vault import Vault
 
-
 try:
     from urllib.parse import quote
 except ImportError:
