@@ -45,7 +45,9 @@ def get_nonempty_report_analysis(response_data):
         return None
 
     analysis = report.get(JOE_JSON_ANALYSIS)
-    if not isinstance(analysis, dict) or not any(analysis.get(section) for section in USABLE_ANALYSIS_SECTIONS):
+    if not isinstance(analysis, dict) or not any(
+        analysis.get(section) for section in USABLE_ANALYSIS_SECTIONS
+    ):
         return None
 
     return analysis

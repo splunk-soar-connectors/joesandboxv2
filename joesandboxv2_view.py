@@ -29,7 +29,9 @@ def _get_ctx_result(result, provides):
 
     ctx_result["data"] = data[0]
     if ctx_result["data"].get("sample_details"):
-        for index, module_data in enumerate(ctx_result["data"]["sample_details"]["system_behavior"]):
+        for index, module_data in enumerate(
+            ctx_result["data"]["sample_details"]["system_behavior"]
+        ):
             module_data.update(
                 {
                     "div_parent_id": f"module_data_{index}",

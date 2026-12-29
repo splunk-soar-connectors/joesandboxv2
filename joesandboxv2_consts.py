@@ -32,7 +32,9 @@ JOE_REPORT_ENDPOINT = "/api/v2/analysis/download"
 JOE_REPUTATION_SEARCH_ENDPOINT = "/api/v2/analysis/search"
 
 # Error and status messages
-JOE_ERR_MSG_UNAVAILABLE = "Error message unavailable. Please check the asset configuration and|or action parameters"
+JOE_ERR_MSG_UNAVAILABLE = (
+    "Error message unavailable. Please check the asset configuration and|or action parameters"
+)
 JOE_URL_SEARCH_ANALYSIS_NOT_FOUND_MSG = "No search analysis found for provided URL"
 JOE_HASH_SEARCH_ANALYSIS_NOT_FOUND_MSG = "No search analysis found for provided hash"
 JOE_REPORT_ALREADY_AVAILABLE_MSG = "The report is already available in vault"
@@ -46,10 +48,18 @@ JOE_ERR_TEST_CONNECTIVITY_FAILED_MSG = "Connectivity test failed"
 JOE_ERR_INVALID_DETONATION_TIME_MSG = "Detonate timeout must be an integer between 30 and 300"
 JOE_ERR_INVALID_ANALYSIS_TIME_MSG = "Analysis time must be an integer between 30 and 300"
 JOE_ERR_REPORT_UNAVAILABLE_MSG = "Analysis of sample with  webid: {webid} is not finished yet"
-JOE_ERR_REPORT_DOWNLOAD_MSG = "Error occurred while downloading report of sample with webid: {webid}"
-JOE_ERR_SAVE_REPORT_MSG = "Error occurred while saving report in vault for sample with webid: {webid}"
-JOE_ERR_INVALID_ANALYSIS_AND_DETONATION_TIME_MSG = "Please provide integer values for both the detonation time and analysis time"
-JOE_ERR_JSON_PARSE_MSG = "Unable to parse the fields parameter into a dictionary.\nResponse text - {raw_text}"
+JOE_ERR_REPORT_DOWNLOAD_MSG = (
+    "Error occurred while downloading report of sample with webid: {webid}"
+)
+JOE_ERR_SAVE_REPORT_MSG = (
+    "Error occurred while saving report in vault for sample with webid: {webid}"
+)
+JOE_ERR_INVALID_ANALYSIS_AND_DETONATION_TIME_MSG = (
+    "Please provide integer values for both the detonation time and analysis time"
+)
+JOE_ERR_JSON_PARSE_MSG = (
+    "Unable to parse the fields parameter into a dictionary.\nResponse text - {raw_text}"
+)
 JOE_ERR_API_UNSUPPORTED_METHOD_MSG = "Unsupported method to make request"
 JOE_ERR_SERVER_CONNECTION_MSG = "Connection failed"
 JOE_ERR_INVALID_URL_MSG = "Status Code: {status_code}. Please provide a valid base URL in configuration parameters. The error is: {error_msg}"
@@ -61,8 +71,12 @@ JOE_ERR_FILE_MSG = "Error while creating file"
 JOE_ERR_REMOVE_DIRECTORY_MSG = "Error while removing directory"
 JOE_PCAP_REPORT_DOWNLOAD_MSG = "PCAP report downloaded successfully"
 JOE_ERR_ADDING_TO_VAULT_FAILED_MSG = "Error occurred while adding the file to vault"
-JOE_ERR_FILE_OR_COOKBOOK_NOT_FOUND_MSG = "Either the file or the cookbook for the provided hash not found in vault"
-JOE_ERR_REPORT_FILENAME_NOT_FOUND_MSG = 'Incorrect response format. Not able to find "Content-Disposition" in headers'
+JOE_ERR_FILE_OR_COOKBOOK_NOT_FOUND_MSG = (
+    "Either the file or the cookbook for the provided hash not found in vault"
+)
+JOE_ERR_REPORT_FILENAME_NOT_FOUND_MSG = (
+    'Incorrect response format. Not able to find "Content-Disposition" in headers'
+)
 JOE_ERR_EMPTY_JSON_REPORT_MSG = "The completed analysis did not return a nonempty JSON report"
 
 # JSON keys
