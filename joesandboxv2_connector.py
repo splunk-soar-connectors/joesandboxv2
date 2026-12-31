@@ -404,7 +404,7 @@ class JoeSandboxV2Connector(BaseConnector):
             consts.JOE_TEST_CONNECTIVITY_PROGRESS_MSG.format(base_url=self._base_url)
         )
 
-        response_status, response = self._make_rest_call(
+        response_status, _response = self._make_rest_call(
             consts.JOE_TEST_CONNECTIVITY_ENDPOINT, action_result
         )
 
