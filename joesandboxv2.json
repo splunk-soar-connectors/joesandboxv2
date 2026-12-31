@@ -14,9 +14,9 @@
     "utctime_updated": "2026-09-14T21:37:04.402990Z",
     "package_name": "phantom_joesandboxv2",
     "main_module": "joesandboxv2_connector.py",
-    "min_phantom_version": "6.1.1",
+    "min_phantom_version": "7.0.0",
     "app_wizard_version": "1.0.0",
-    "python_version": "3.9, 3.13",
+    "python_version": "3.13",
     "fips_compliant": true,
     "latest_tested_versions": [
         "API v2 August 9th, 2022"
@@ -4638,9 +4638,6 @@
             "versions": "EQ(*)"
         }
     ],
-    "pip39_dependencies": {
-        "wheel": []
-    },
     "pip313_dependencies": {
         "wheel": []
     }

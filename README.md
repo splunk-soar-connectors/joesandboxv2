@@ -4,7 +4,7 @@ Publisher: Splunk <br>
 Connector Version: 2.1.5 <br>
 Product Vendor: Joe Security LLC <br>
 Product Name: Joe Sandbox v2 <br>
-Minimum Product Version: 6.1.1
+Minimum Product Version: 7.0.0
 
 This app supports executing investigative actions to analyze files and URLs on Joe Sandbox
 
