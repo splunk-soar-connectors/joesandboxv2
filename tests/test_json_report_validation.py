@@ -32,7 +32,7 @@ class JsonReportValidationTestCase(unittest.TestCase):
     def test_nonempty_analysis_passes(self):
         analysis = {"generalinfo": {"target": "sample"}}
         response = {JOE_JSON_RESPONSE: {JOE_JSON_ANALYSIS: analysis}}
-        self.assertIs(get_nonempty_report_analysis(response), analysis)
+        assert get_nonempty_report_analysis(response) is analysis
 
 
 if __name__ == "__main__":
