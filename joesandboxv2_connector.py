@@ -1,4 +1,4 @@
-# File: joesandboxv2_connector.py
+# This source file is joesandboxv2_connector.py.
 #
 # Copyright (c) 2019-2026 Splunk Inc.
 #

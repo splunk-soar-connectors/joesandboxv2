@@ -1,4 +1,4 @@
-# File: joesandboxv2_consts.py
+# This source file is joesandboxv2_consts.py.
 #
 # Copyright (c) 2019-2026 Splunk Inc.
 #
